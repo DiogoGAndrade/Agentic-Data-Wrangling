@@ -1,0 +1,13 @@
+dataset,condition,model,task_type,n_folds,mean,std,metric,enforcement_changes
+platform,GUARDRAILS_ONLY,LogReg,classification,5,0.377799861922497,0.0001547954069106,f1_macro,g12_inject:scale_features(linear)
+platform,GUARDRAILS_ONLY,RF,classification,5,0.4929640714689247,0.0112953048136743,f1_macro,
+platform,GUARDRAILS_ONLY,KNN,classification,5,0.5017956141212925,0.0172942965678163,f1_macro,
+platform,GUARDRAILS_ONLY,GBM,classification,5,0.4094673672093655,0.0039176065968223,f1_macro,
+support2_clf,GUARDRAILS_ONLY,LogReg,classification,5,0.8583599578731409,0.0100665716898479,f1_macro,g12_inject:scale_features(linear)
+support2_clf,GUARDRAILS_ONLY,RF,classification,5,0.8694469817448793,0.0073280714530129,f1_macro,
+support2_clf,GUARDRAILS_ONLY,KNN,classification,5,0.5491083845540498,0.0087695308439816,f1_macro,
+support2_clf,GUARDRAILS_ONLY,GBM,classification,5,0.8727539055629554,0.0085367014818145,f1_macro,
+support2_reg,GUARDRAILS_ONLY,Ridge,regression,5,0.7258115312866842,0.0129200884413938,r2,g12_inject:scale_features(linear)
+support2_reg,GUARDRAILS_ONLY,KNN,regression,5,0.8699850587931763,0.0067072652745362,r2,
+support2_reg,GUARDRAILS_ONLY,RF,regression,5,0.9449494056668382,0.0067110782215302,r2,
+support2_reg,GUARDRAILS_ONLY,GBM,regression,5,0.9408682683205107,0.007058965354972661,r2,
