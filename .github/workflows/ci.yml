@@ -1,0 +1,25 @@
+name: CI
+
+# Unit tests and committed-result checks. No dataset is downloaded and no language model is called.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: python -m pip install -r requirements.txt pytest
+      - run: python -m compileall -q App engine evaluation llm data/scripts
+      - run: python -m pytest -q

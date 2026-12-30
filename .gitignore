@@ -7,7 +7,8 @@ venv/
 
 # Local data and experiment outputs are not versioned; see evaluation/README.md
 # for how to regenerate them.
-data/
+data/*
+!data/scripts/
 debug/
 evaluation/outputs/
 evaluation/debug_llm/
