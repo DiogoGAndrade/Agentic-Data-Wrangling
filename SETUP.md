@@ -19,8 +19,8 @@ about this project. It covers Windows, macOS, and Linux; commands differ where n
 ## 2. Clone and install
 
 ```bash
-git clone <this-repository-url>
-cd <repository-folder>
+git clone https://github.com/DiogoGAndrade/Agentic-Data-Wrangling.git
+cd Agentic-Data-Wrangling
 
 # Optional but recommended: an isolated virtual environment
 python -m venv .venv
@@ -83,11 +83,11 @@ active.
 ## 5. Run the tests
 
 ```bash
+pip install pytest
 pytest
 ```
 
-This runs the unit tests for the cleaning-action executors in `tests/` and does not
-require Ollama.
+This runs the tests in `tests/`. They do not require Ollama or any dataset.
 
 ## 6. Reproduce the evaluation (optional, advanced)
 
@@ -97,9 +97,9 @@ downstream evaluation. It takes several hours on a single machine, depending on
 hardware (the thesis reports roughly 3 minutes per plan for the smallest model and
 roughly 18 minutes for the largest, per dataset).
 
-1. Place the raw datasets under `data/raw/<dataset_name>/` (see
-   `evaluation/README.md` for the exact source and expected filenames for each of the
-   nine datasets; they are all public).
+1. Download the datasets and write each one to `data/exports/<name>/c0_raw.csv` with
+   `data/scripts/prepare_datasets.py`. [evaluation/README.md](evaluation/README.md) lists the
+   sources and the steps this repository does not cover.
 2. Pull every model listed in `run_all_models.ps1` (Section 3 above lists them).
 3. From the project root, on Windows PowerShell:
 
