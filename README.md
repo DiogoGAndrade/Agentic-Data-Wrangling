@@ -37,7 +37,7 @@ The looser threshold is the baseline's standard deviation. The stricter one adds
 **What these figures do not show**
 
 - **The wins are not independent.** They are three or four dataset and algorithm cells repeated across eight
-  models, whose plans converge once the rules are applied.
+  models that share the same plan file on SUPPORT2, so they do not rank the models either.
 - **One development dataset did get slightly worse.** On Adult with logistic regression there are eight small
   losses, one per language model, of 0.0027 to 0.0028 F1-macro against a threshold of 0.0023.
 - **There are no significance tests**, because per-fold scores were not saved.

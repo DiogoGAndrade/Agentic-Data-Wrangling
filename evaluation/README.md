@@ -54,7 +54,7 @@ No dataset is redistributed here. Each keeps its own terms.
 | `bank` | Bank Marketing | [UCI](https://archive.ics.uci.edu/dataset/222/bank+marketing) | Held out |
 | `house_prices` | House Prices | [Kaggle](https://www.kaggle.com/c/house-prices-advanced-regression-techniques) | Held out, regression |
 | `support2_clf`, `support2_reg` | SUPPORT2 | [UCI](https://archive.ics.uci.edu/dataset/880/support2) | Hardest datasets |
-| `platform` | Customer lifetime value data, target `purchased` | Source not recorded in this repository | Hardest datasets |
+| `platform` | Synthetic e-commerce data: 5,000 invented users, target `purchased`, `age` missing in 48.9% of rows by design | Simulated for the 365 Data Science [ML Process course](https://github.com/PlayingNumbers/ML_Process_Course) (`clv_data.csv`) | Hardest datasets |
 
 Every script reads `data/exports/<name>/c0_raw.csv`. `data/scripts/prepare_datasets.py` writes that file for the
 seven development and held-out datasets, from the paths you give it:
@@ -82,7 +82,11 @@ New outputs go to `evaluation/outputs/`, which Git ignores.
 
 ## Known gaps in reproducibility
 
+- The stored plan files are not independent across language models. On SUPPORT2, all eight models share one
+  identical file, so those scores do not compare the models with each other.
 - There is no script here that turns the raw SUPPORT2 and `platform` files into `c0_raw.csv`.
+  For `platform`, the prepared file drops the two index columns and sets `purchased` to 1 when `purchases` is above 0.
+- The public `platform` simulation sets no random seed, so running it again gives different rows. Use the published CSV.
 - The master table reports 20,000 rows for `bank` and 30,000 for `diabetes`, fewer than the full datasets. The
   sampling step is not in this repository.
 - Per-fold scores were not saved, so no significance test is possible. Comparisons use thresholds based on the
