@@ -1,0 +1,19 @@
+measure,statistic,value
+sus_score,mean,80.0
+sus_score,median,82.5
+sus_score,standard deviation (population),13.8
+sus_score,minimum,57.5
+sus_score,maximum,95.0
+sus_1_would_use_frequently,"mean, 1 to 5",4.4
+sus_2_unnecessarily_complex,"mean, 1 to 5",1.6
+sus_3_easy_to_use,"mean, 1 to 5",3.8
+sus_4_need_technical_support,"mean, 1 to 5",2.0
+sus_5_functions_well_integrated,"mean, 1 to 5",4.4
+sus_6_too_much_inconsistency,"mean, 1 to 5",1.4
+sus_7_most_people_learn_quickly,"mean, 1 to 5",3.8
+sus_8_cumbersome_to_use,"mean, 1 to 5",1.6
+sus_9_felt_confident,"mean, 1 to 5",4.2
+sus_10_needed_to_learn_a_lot,"mean, 1 to 5",2.0
+q13_trusted_recommendations_without_manual_verification,"mean, 1 to 5",3.6
+q14_provenance_increased_confidence,"mean, 1 to 5",4.8
+q15_system_transparent_about_changes,"mean, 1 to 5",4.6
