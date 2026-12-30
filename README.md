@@ -12,7 +12,7 @@
 |---|---|
 | **Problem** | A language model can suggest a plausible cleaning plan that quietly makes the downstream model worse. |
 | **Solution** | A local model proposes the plan, nine fixed rules rewrite or remove unsafe steps, and an engine runs the result and logs every change. |
-| **Result** | On the hardest datasets, none of 96 comparisons was meaningfully worse than no cleaning, and a 3B model matched a 14B one. |
+| **Result** | On the hardest datasets, none of 96 comparisons was meaningfully worse than no cleaning. |
 | **Data** | Nine datasets, not redistributed here. Aggregate scores are in [`evaluation/results/`](evaluation/results/). |
 | **Demo** | A static page that illustrates the interface. The real application runs locally with [Ollama](https://ollama.com). |
 

@@ -12,13 +12,30 @@ Aggregate scores only, in [`results/`](results/). There are no dataset rows and 
 | `ABLATION_EMPTY_PLAN.csv` | The same cells with the guardrails applied to an empty plan, so without a language model |
 | `phase_b_scorecard_primary_corrected.csv` | Held-out datasets: C0 against C4 with the win, tie or loss verdict |
 | `MASTER_RESULTS_TABLE.csv` | Development and held-out datasets, all conditions |
+| `historical/C4_DEVELOPMENT_UNVERIFIED_PLANS.csv` | 128 earlier C4 rows, kept for the record and **not part of any reported figure** |
 
 `tests/test_reported_results.py` checks the figures in the main README against these files.
 
-**Reading the master table.** The C4 comparison uses the rows whose `condition` ends in the downstream
-algorithm, for example `C4_qwen2.5_3b_logreg`. Rows without that ending, such as `C4_qwen2.5_3b`, come from
-result files with no per-algorithm tag and are not part of the reported comparison. Some of them score lower:
-the largest drop is −0.0494 F1-macro, on Adult with logistic regression.
+**C4 rows on the development datasets.** Use the rows whose `condition` ends in the downstream algorithm, for
+example `C4_qwen2.5_3b_logreg`. `run_c4_all.py` writes one result file per algorithm, and `consolidate_results.py`
+then keeps only the row where the algorithm matches the plan.
+
+**Historical C4 rows.** The 128 rows in `historical/` have no algorithm in their name, for example
+`C4_qwen2.5_3b`. Each one was traced to a result file such as `results_c4_qwen2.5_3b.csv`, but that file does not
+record which plan was used, and no run log survives. Without the name, the consolidator cannot check that the plan
+was written for the algorithm being scored. Only 63 of the 128 equal the reported value for the same cell, and the
+largest drop against no cleaning is 0.0494 F1-macro, on Adult with logistic regression. They are not comparable
+with the reported results.
+
+**C4 rows on the held-out datasets.** Here the reported scorecard matches the 20 rows *without* an algorithm in
+their name (`C4_bank_phase_b`, and `C4_qwen2.5_3b` and `C4_qwen2.5_14b` on Heart and House Prices), so they stay in the
+master table. The rows that do name an algorithm hold other values in 10 of the 24 cells. The only one that
+would change a verdict is Bank with KNN: 0.6690 instead of 0.7011, a loss instead of a tie.
+
+All 24 cells were run again on 30 December 2026 from the stored plans, with the package versions in
+`requirements.lock.txt`. Every cell gave the scorecard value to four decimals except Bank with logistic
+regression (0.7465 instead of 0.7471, still a tie). Newer versions of scikit-learn change the random forest scores:
+with 1.9.1, the Bank baseline is 0.7719 instead of 0.7010.
 
 **"Curated" plans.** `run_phase_c_curated.py` does not call a language model. It evaluates plan files already
 on disk, described in the script as "curated and original". Those plan files are not in this repository.
