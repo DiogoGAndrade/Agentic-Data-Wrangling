@@ -1,20 +1,20 @@
 # User Study Materials
 
-This directory contains the instruments and de-identified results associated with the user-centred evaluation reported in the dissertation *Building an Auditable LLM-Powered Assistant for Data Wrangling*.
+This directory contains the instruments and aggregated results associated with the user-centred evaluation reported in the dissertation *Building an Auditable LLM-Powered Assistant for Data Wrangling*.
 
 ## Contents
 
 - `pre_use_questionnaire.pdf`  
   Complete pre-use questionnaire administered through Qualtrics. The document includes participant information, informed-consent wording, background questions, prior experience with data preparation, perceived task difficulty, familiarity with data-wrangling tools, and expectations regarding automated assistance.
 
-- `pre_use_questionnaire_results_public.csv`  
-  Public, de-identified version of the pre-use questionnaire responses. Qualtrics technical metadata, preview records, non-consenting responses, exact timestamps, IP addresses, location fields, response identifiers and free-text fields that could increase re-identification risk were removed. The file contains 34 consenting responses, of which 26 are marked complete and 8 partial.
+- `pre_use_questionnaire_summary.csv`  
+  Number of respondents per answer for the 34 consenting responses, of which 26 are complete and 8 partial. Answers given by fewer than three people are combined.
 
 - `post_use_questionnaire_and_sus.pdf`  
   Complete post-use questionnaire, including the ten-item System Usability Scale (SUS), supplementary questions on transparency, confidence, speed and output quality, and open-ended feedback questions.
 
-- `post_use_questionnaire_and_sus_results_public.csv`  
-  Public, de-identified version of the formative post-use study responses. Qualtrics technical metadata, the preview record, exact timestamps, IP addresses, location fields, response identifiers and open-ended free-text answers were removed. Five participant responses are retained.
+- `post_use_questionnaire_and_sus_summary.csv`  
+  Mean per item and SUS score statistics for the five participants.
 
 - `usability_task_instructions.pdf`  
   Retrospective written reconstruction of the standardised verbal instructions used during the formative usability sessions. This document was prepared after data collection to document the study protocol and was not distributed as a written participant handout during the original sessions.
@@ -25,7 +25,7 @@ Pilot testing began on 17 April 2026. Following pilot feedback, the instrument w
 
 Respondents completed the questionnaire before exposure to the prototype. The questionnaire therefore measured prior experience, perceived difficulty and expectations rather than direct system usability.
 
-The public response file excludes one Qualtrics Survey Preview record and one response that explicitly declined consent.
+The summary excludes one Qualtrics Survey Preview record and one response that explicitly declined consent.
 
 ## Formative Post-Use Study
 
@@ -49,7 +49,7 @@ The five participants produced a mean SUS score of 80.0.
 
 Participation was voluntary and based on informed consent presented within the questionnaire instruments. The study was reviewed and approved by the NOVA IMS Ethics Committee under Project No. DSCI2026-4-176064.
 
-The public CSV files contain only de-identified response data. Direct identifiers, online identifiers, precise location information, exact response timestamps and Qualtrics-specific response identifiers have been removed. Free-text responses that could increase re-identification risk were also excluded from the public versions.
+Participants were told that their responses would be used exclusively for academic research. Individual responses are therefore not published here, only totals and means.
 
 ## Relationship to the Dissertation
 

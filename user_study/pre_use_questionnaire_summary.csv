@@ -1,0 +1,110 @@
+question,answer,respondents
+response_status,Complete,26
+response_status,Partial,8
+current_situation,Working professionally,13
+current_situation,Master's student,13
+current_situation,Undergraduate student,5
+current_situation,"Answers given by fewer than 3 people, combined",3
+field_or_professional_area,Data Science / Analytics,11
+field_or_professional_area,Management / Business / Economics,9
+field_or_professional_area,Engineering (non-computing),4
+field_or_professional_area,"Answers given by fewer than 3 people, combined",10
+role_of_data_in_current_activity,Working with data is a central part of my role,12
+role_of_data_in_current_activity,I occasionally work on tasks that involve analysing or handling data,8
+role_of_data_in_current_activity,I regularly work with data as part of my studies or job,8
+role_of_data_in_current_activity,I rarely engage in tasks involving data,4
+role_of_data_in_current_activity,"Answers given by fewer than 3 people, combined",2
+q1_data_preparation_familiarity,8,13
+q1_data_preparation_familiarity,No answer,8
+q1_data_preparation_familiarity,2,6
+q1_data_preparation_familiarity,6,3
+q1_data_preparation_familiarity,"Answers given by fewer than 3 people, combined",4
+q2_prior_data_preparation_frequency,More than 40 times,12
+q2_prior_data_preparation_frequency,1-5 times,8
+q2_prior_data_preparation_frequency,20-39 times,5
+q2_prior_data_preparation_frequency,6-19 times,5
+q2_prior_data_preparation_frequency,No answer,3
+q2_prior_data_preparation_frequency,"Answers given by fewer than 3 people, combined",1
+q3_approaches_used (several answers allowed),"Conversational AI assistants (e.g., ChatGPT, Claude) used to ask for help (e.g., explanations, code suggestions, debugging)",25
+q3_approaches_used (several answers allowed),"Programming scripts or queries (e.g., Python, R, SQL)",22
+q3_approaches_used (several answers allowed),"Spreadsheet-based tools (e.g., Excel, Power Query)",21
+q3_approaches_used (several answers allowed),"Conversational AI assistants used to suggest data cleaning or transformation steps (e.g., generating code or describing actions to perform)",12
+q3_approaches_used (several answers allowed),Data preparation systems with integrated LLMs that automatically apply transformations,6
+q3_approaches_used (several answers allowed),"Dedicated data preparation tools (e.g., OpenRefine, KNIME, Trifacta)",3
+q4_most_used_tool_category,"Spreadsheet-based tools (e.g., Excel, Power Query)",14
+q4_most_used_tool_category,"Programming scripts or queries (e.g., Python, R, SQL)",10
+q4_most_used_tool_category,No answer,6
+q4_most_used_tool_category,Data preparation systems with integrated LLMs that automatically apply transformations,3
+q4_most_used_tool_category,"Answers given by fewer than 3 people, combined",1
+q6_share_of_tasks_using_conversational_ai,76-100% of the time,8
+q6_share_of_tasks_using_conversational_ai,1-25% of the time,7
+q6_share_of_tasks_using_conversational_ai,26-50% of the time,6
+q6_share_of_tasks_using_conversational_ai,No answer,6
+q6_share_of_tasks_using_conversational_ai,51-75% of the time,6
+q6_share_of_tasks_using_conversational_ai,"Answers given by fewer than 3 people, combined",1
+q7_most_used_conversational_ai,ChatGPT,15
+q7_most_used_conversational_ai,Claude,7
+q7_most_used_conversational_ai,No answer,6
+q7_most_used_conversational_ai,Gemini / Bard,3
+q7_most_used_conversational_ai,"Answers given by fewer than 3 people, combined",3
+q8_1_difficulty_missing_values,No answer,12
+q8_1_difficulty_missing_values,Difficult,8
+q8_1_difficulty_missing_values,Easy,8
+q8_1_difficulty_missing_values,Neither easy nor diffficult,4
+q8_1_difficulty_missing_values,"Answers given by fewer than 3 people, combined",2
+q8_2_difficulty_errors_and_inconsistencies,Difficult,12
+q8_2_difficulty_errors_and_inconsistencies,No answer,11
+q8_2_difficulty_errors_and_inconsistencies,Easy,7
+q8_2_difficulty_errors_and_inconsistencies,"Answers given by fewer than 3 people, combined",4
+q8_3_difficulty_outliers,No answer,11
+q8_3_difficulty_outliers,Easy,9
+q8_3_difficulty_outliers,Neither easy nor diffficult,8
+q8_3_difficulty_outliers,Difficult,5
+q8_3_difficulty_outliers,"Answers given by fewer than 3 people, combined",1
+q8_4_difficulty_column_semantics,No answer,11
+q8_4_difficulty_column_semantics,Easy,9
+q8_4_difficulty_column_semantics,Neither easy nor diffficult,5
+q8_4_difficulty_column_semantics,Difficult,5
+q8_4_difficulty_column_semantics,Very Easy,3
+q8_4_difficulty_column_semantics,"Answers given by fewer than 3 people, combined",1
+q8_5_difficulty_transform_or_encode,No answer,11
+q8_5_difficulty_transform_or_encode,Neither easy nor diffficult,8
+q8_5_difficulty_transform_or_encode,Easy,7
+q8_5_difficulty_transform_or_encode,Difficult,5
+q8_5_difficulty_transform_or_encode,"Answers given by fewer than 3 people, combined",3
+q8_6_difficulty_feature_inclusion,No answer,11
+q8_6_difficulty_feature_inclusion,Neither easy nor diffficult,9
+q8_6_difficulty_feature_inclusion,Difficult,6
+q8_6_difficulty_feature_inclusion,Very Difficult,4
+q8_6_difficulty_feature_inclusion,Easy,4
+q9_awareness_of_llm_integrated_systems,"Yes, but I have never used such systems",13
+q9_awareness_of_llm_integrated_systems,"Yes, and I have used such systems",9
+q9_awareness_of_llm_integrated_systems,No answer,7
+q9_awareness_of_llm_integrated_systems,"No, I was not aware of this possibility",5
+q10_confidence_in_llm_integrated_systems,No answer,11
+q10_confidence_in_llm_integrated_systems,1,6
+q10_confidence_in_llm_integrated_systems,4,6
+q10_confidence_in_llm_integrated_systems,2,5
+q10_confidence_in_llm_integrated_systems,3,4
+q10_confidence_in_llm_integrated_systems,"Answers given by fewer than 3 people, combined",2
+q11_1_automation_reduces_effort,Agree,16
+q11_1_automation_reduces_effort,No answer,12
+q11_1_automation_reduces_effort,Neither agree nor disagree,3
+q11_1_automation_reduces_effort,"Answers given by fewer than 3 people, combined",3
+q11_2_prefer_control_over_full_automation,No answer,12
+q11_2_prefer_control_over_full_automation,Agree,11
+q11_2_prefer_control_over_full_automation,Neither agree nor disagree,6
+q11_2_prefer_control_over_full_automation,Strongly agree,3
+q11_2_prefer_control_over_full_automation,"Answers given by fewer than 3 people, combined",2
+q11_3_trust_when_steps_are_inspectable,No answer,12
+q11_3_trust_when_steps_are_inspectable,Agree,8
+q11_3_trust_when_steps_are_inspectable,Strongly agree,7
+q11_3_trust_when_steps_are_inspectable,Neither agree nor disagree,6
+q11_3_trust_when_steps_are_inspectable,"Answers given by fewer than 3 people, combined",1
+q11_4_transparency_and_reproducibility_important,No answer,12
+q11_4_transparency_and_reproducibility_important,Agree,11
+q11_4_transparency_and_reproducibility_important,Strongly agree,9
+q11_4_transparency_and_reproducibility_important,"Answers given by fewer than 3 people, combined",2
+q12_ideal_role_of_intelligent_systems,"Automatically perform tasks, while allowing user inspection and control",22
+q12_ideal_role_of_intelligent_systems,No answer,8
+q12_ideal_role_of_intelligent_systems,"Assist mainly in complex or ambiguous tasks, leaving execution to the user",4

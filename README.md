@@ -81,7 +81,7 @@ evaluation/     Experiment harness, condition contexts, and analysis scripts
 tests/          Unit tests for actions and guardrails, and checks on the reported figures
 data/scripts/   Dataset preparation scripts (the data itself is not included)
 user_study/     Questionnaire instruments, reconstructed task instructions,
-                and de-identified responses
+                and aggregated results
 ```
 
 Datasets, `debug/` and `evaluation/outputs/` are not version-controlled (see `.gitignore`).
